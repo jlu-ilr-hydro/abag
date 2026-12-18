@@ -1,0 +1,3 @@
+# Documentation tools only; install the package's runtime dependencies separately.
+sphinx
+pydata-sphinx-theme

@@ -1,0 +1,25 @@
+# Numerische Berechnungen und Tabellen
+numpy
+pandas
+scipy
+numba
+
+# Geodaten und Geländeanalyse
+geopandas
+shapely
+rasterio
+pysheds
+xdem
+
+# Darstellung
+matplotlib
+
+# Dateiformate
+openpyxl
+pyarrow
+
+# Optional: MPI-Ausführung
+# mpi4py
+
+# Für das Startskript, falls Numba auf TBB eingestellt ist
+# tbb
