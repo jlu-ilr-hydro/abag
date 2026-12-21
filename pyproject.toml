@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abag"
+version = "0.1.0"
+description = "Spatial soil erosion assessment using the Allgemeine Bodenabtragsgleichung"
+readme = "README.md"
+requires-python = ">=3.14"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Philipp Kraft", email = "16303297+philippkraft@users.noreply.github.com" },
+]
+keywords = ["erosion", "ABAG", "soil", "geospatial", "Hesse"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "numba",
+    "geopandas",
+    "shapely",
+    "rasterio",
+    "pysheds",
+    "xdem",
+    "matplotlib",
+    "openpyxl",
+    "pyarrow",
+    "click",
+]
+
+[project.optional-dependencies]
+mpi = ["mpi4py"]
+tbb = ["tbb"]
+gdal = ["gdal"]
+docs = [
+    "sphinx",
+    "pydata-sphinx-theme",
+]
+
+[tool.setuptools.packages.find]
+include = ["abag*"]
+
+[tool.setuptools.package-data]
+abag = ["*.parquet"]

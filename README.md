@@ -31,8 +31,9 @@ URL or DOI]**.
 ## Requirements
 
 The author reports using Python 3.14 with a current scientific Python
-environment. Exact versions and a lock file were not supplied. Compatibility
-with other versions or fresh installations has not yet been tested.
+environment. The package declares Python 3.14 or newer. Exact dependency
+versions and a lock file were not supplied. Compatibility with fresh
+installations has not yet been tested.
 
 The code directly imports NumPy, pandas, SciPy, GeoPandas, Shapely, pysheds,
 xdem and Matplotlib. Running the box runner also requires Numba. Reading Excel
@@ -41,9 +42,17 @@ MPI execution requires mpi4py and a working MPI implementation. The supplied
 launch script configures Numba's TBB threading layer; that configuration
 requires a working TBB installation.
 
-No packaging configuration or published release was supplied; installation
-from PyPI should not be assumed. Place the `abag` package directory on the
-Python import path and install its dependencies in your environment.
+Install the package and its runtime dependencies from the repository root:
+
+```bash
+python -m pip install .
+```
+
+For MPI or Numba TBB support, install the corresponding optional dependencies:
+
+```bash
+python -m pip install ".[mpi,tbb]"
+```
 
 ## Input data
 
